@@ -12,7 +12,7 @@
 #   curl -fsSL ... | bash -s -- --no-venv --skip-setup
 #
 # ============================================================================
-
+# FallingSummer/2026D7
 set -e
 
 # Guard against environment leakage when the installer is launched from another
